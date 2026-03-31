@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>calendar-icon demo</title>
+  <script src="calendar-icon.js"></script>
+  <style>
+    body { font-family: sans-serif; padding: 2em; }
+    .row { display: flex; align-items: center; gap: 1em; margin: 1em 0; }
+  </style>
+</head>
+<body>
+  <h1>calendar-icon web component</h1>
+
+  <div class="row">
+    <calendar-icon size="64px"></calendar-icon>
+    <span>Today (default, no attributes)</span>
+  </div>
+
+  <div class="row">
+    <calendar-icon month="JAN" day="1" size="64px"></calendar-icon>
+    <span>Explicit: JAN 1</span>
+  </div>
+
+  <div class="row">
+    <calendar-icon month="DEC" day="25" size="64px"></calendar-icon>
+    <span>Explicit: DEC 25</span>
+  </div>
+
+  <div class="row">
+    <calendar-icon size="20px"></calendar-icon>
+    <span>Inline size (20px) - emoji replacement scale</span>
+  </div>
+
+  <div class="row">
+    <calendar-icon size="1em"></calendar-icon>
+    <span>1em (inherits font size)</span>
+  </div>
+
+  <h2 style="font-size: 2em;">
+    Team Availability <calendar-icon size="1em"></calendar-icon>
+  </h2>
+</body>
+</html>
